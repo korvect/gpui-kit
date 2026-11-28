@@ -1,3 +1,5 @@
+// Modified by Korvect for Nauterm.
+
 use gpui::{App, Context, Pixels, Subscription, Task, px};
 use instant::Duration;
 use web_time::Instant;

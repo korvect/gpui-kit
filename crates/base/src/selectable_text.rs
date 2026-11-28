@@ -1,3 +1,5 @@
+// Modified by Korvect for Nauterm.
+
 use std::ops::Range;
 
 use gpui::{

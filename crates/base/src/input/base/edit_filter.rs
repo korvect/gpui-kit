@@ -1,3 +1,5 @@
+// Added by Korvect for Nauterm.
+
 use std::borrow::Cow;
 
 /// Filtering for committed, single-line user edits. It is independent of numeric

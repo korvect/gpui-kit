@@ -1,3 +1,5 @@
+// Modified by Korvect for Nauterm.
+
 use std::{collections::BTreeMap, ops::Range, sync::Arc};
 
 use gpui::SharedString;

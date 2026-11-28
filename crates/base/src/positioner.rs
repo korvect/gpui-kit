@@ -1,3 +1,5 @@
+// Modified by Korvect for Nauterm.
+
 //! Shared popup positioning.
 //!
 //! Every anchored surface in Base resolves its position here so that flipping,

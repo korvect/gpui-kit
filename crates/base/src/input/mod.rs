@@ -1,3 +1,5 @@
+// Modified by Korvect for Nauterm.
+
 //! Text input: the shared editing engine and the three states built on it.
 //!
 //! Nothing here should be `pub` unless it is reachable from outside the crate.
